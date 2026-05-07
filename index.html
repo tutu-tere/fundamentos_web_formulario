@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Formulario de registro</title>
+  </head>
+  <body>
+    <!--
+    titulo ¡Registrate y unete a la comunidad!
+    1. nombre
+    2. apellido
+    3. correo electronico
+    4. contraseña
+    5. Confirmar contraseña
+    6. fecha de nacimiento
+    7. genero, radio
+    6. checkbox suscribete a nuestro boletin de noticias
+    8. textarea una descripcion de mi mismo:
+    9. dropox selecciona tus intereses: Musica-deportes-viajes-tecnologia
+    10. submit. Registrate
+    -->
+
+    <h1 class="titulo-principal">¡Registrate y únete a la comunidad!</h1>
+    <form action="">
+      <div class="nombre-apellido">
+        <br />
+        <label for="nombre">Nombre: </label>
+        <input type="text" id="nombre" name="nombre" />
+        <label for="apellido">Apellido: </label>
+        <input type="text" id="apellido" name="apellido" />
+      </div>
+      <div class="correo">
+        <br />
+        <label>Correo electrónico: </label>
+        <input type="text" name="correo" placeholder="Ingresa tu correo " />
+      </div>
+      <div class="contrasena">
+        <br />
+        <label>Contraseña: </label>
+        <input
+          type="password"
+          name="contraseña"
+          placeholder="Ingresa tu contraseña"
+        />
+        <label>Confirma tu contraseña: </label>
+        <input
+          type="password"
+          name="confirma_contraseña"
+          placeholder="Confirma tu contraseña"
+        />
+      </div>
+      <div class="naciomiento">
+        <br />
+        <label for="fecha_nacimiento">Fecha de nacimiento: </label>
+        <input type="date" id="fecha_nacimiento" name="fecha_nacimiento" />
+      </div>
+      <div class="genero">
+        <br />
+        <label>Genero:</label>
+        <input type="radio" id="femenino" name="genero" value="femenino" />
+        <label for="femenino">Femenino</label>
+        <input type="radio" id="masculino" name="genero" value="masculino" />
+        <label for="masculino">Masculino</label>
+        <input type="radio" id="indefinido" name="genero" value="indefinido" />
+        <label for="indefinido">Prefiero no decir</label>
+        <br /><br />
+      </div>
+      <div class="checkbox">
+        <input type="checkbox" id="acepto" name="acepto" />
+        <label for="acepto">Suscribete a nuestro boletin de noticias</label>
+      </div>
+      <div class="descripcion">
+        <br />
+        <label for="descripcion">Descripción de mi mismo: </label>
+        <textarea
+          id="descripcion"
+          name="descripcion"
+          rows="6"
+          cols="60"
+        ></textarea>
+      </div>
+      <div class="intereses">
+        <label for="intereses">Intereses: </label>
+        <select id="intereses" name="intereses">
+          <option value="musica">Música</option>
+          <option value="deportes">Deportes</option>
+          <option value="viajes">Viajes</option>
+          <option value="tecnologia">Tecnología</option>
+        </select>
+      </div>
+      <br />
+      <input type="submit" value="¡Registrarse!" />
+    </form>
+  </body>
+</html>
